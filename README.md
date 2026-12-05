@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 * 💡 Interested in **Data Analytics, Artificial Intelligence, and Large Language Models**
 * 📊 Passionate about transforming raw data into **meaningful insights and solutions**
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Programming:**
 Python, JavaScript, SQL
@@ -36,7 +36,7 @@ Git, GitHub, Postman, VS Code, Jupyter Notebook, Google Colab
 
 ---
 
-## 📊 Current Focus
+##  Current Focus
 
 * 🔎 Data Cleaning & Exploratory Data Analysis
 * 📈 Data Visualization & Statistical Analysis
@@ -48,7 +48,7 @@ Git, GitHub, Postman, VS Code, Jupyter Notebook, Google Colab
 
 ---
 
-## 🚀 Projects
+## Projects
 
 I'm currently working on projects focused on:
 
@@ -58,7 +58,7 @@ I'm currently working on projects focused on:
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 * 💼 LinkedIn: [linkedin.com/in/mridul-thakur-a28b12232](https://www.linkedin.com/in/mridul-thakur-a28b12232/)
 * 📧 Email: [mridul.t99@gmail.com](mailto:mridul.t99@gmail.com)
@@ -66,11 +66,11 @@ I'm currently working on projects focused on:
 
 ---
 
-## ⚡ Fun Fact
+## Fun Fact
 
 I enjoy **learning how things work at a deeper level**, experimenting with new technologies, and turning what I learn into practical projects and real-world solutions. 🚀
 
 ---
 
-⭐ Feel free to explore my repositories and connect!
+ Feel free to explore my repositories and connect!
 
